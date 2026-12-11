@@ -1,0 +1,2 @@
+# EscribaIA
+Escriba clínica conversacional
